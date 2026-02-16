@@ -101,3 +101,9 @@ node_modules/
 ## Miscellaneous
 ##############################
 *.log
+
+# Ignore Gradle build output directory
+build
+
+# Ignore Kotlin plugin data
+.kotlin
